@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Time Table for First Year Students</title>
+</head>
+<body>
+    <style>
+    body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+    }
+
+    h1 {
+        margin-top: 30px;
+    }
+
+    h2 {
+        margin-bottom: 25px;
+    }
+
+    table {
+        margin: auto;
+        border: 2px solid gray;
+        border-spacing: 2px;
+        background-color: white;
+    }
+
+    th {
+        background-color: #f5c99f;
+        border: 1px solid gray;
+        padding: 8px 4px;
+        white-space: nowrap;
+    }
+
+    td {
+        border: 1px solid white;
+        padding: 6px;
+        color: white;
+        text-align: center;
+    }
+
+    .blue {
+        background-color: #123bc5;
+    }
+
+    .red {
+        background-color: red;
+    }
+
+    .purple {
+        background-color: #9900cc;
+    }
+
+    .brown {
+        background-color: #804747;
+    }
+
+    .cyan {
+        background-color: #00cccc;
+    }
+
+    .subjects {
+        text-align: left;
+        width: 740px;
+        margin: 30px auto;
+        line-height: 1.8;
+    }
+</style>
+
+<h1>Computer University</h1>
+<h2>Time Table for First Year Students</h2>
+
+<table>
+    <tr>
+        <th>Day</th>
+        <th>8:00-8:45</th>
+        <th>8:45-9:30</th>
+        <th>9:30-10:15</th>
+        <th>10:15-11:00</th>
+        <th>11:00-11:45</th>
+        <th>11:45-1:00</th>
+        <th>1:00-1:45</th>
+        <th>1:45-2:30</th>
+    </tr>
+
+    <tr>
+        <td class="blue">Monday</td>
+        <td class="blue" colspan="2">101</td>
+        <td class="red" colspan="2">English</td>
+        <td class="cyan">lunch</td>
+        <td class="brown" colspan="2">Maths</td>
+        <td class="purple">Myanmar</td>
+    </tr>
+
+    <tr>
+        <td class="blue">Tuesday</td>
+        <td class="blue" rowspan="2">102</td>
+        <td class="brown" colspan="2">Maths</td>
+        <td class="purple">Myanmar</td>
+        <td class="cyan">lunch</td>
+        <td class="blue" colspan="2">103</td>
+        <td class="blue">104</td>
+    </tr>
+
+    <tr>
+        <td class="blue">Wednesday</td>
+        <td class="red">English</td>
+        <td class="blue" colspan="2">101</td>
+        <td class="cyan">lunch</td>
+        <td class="blue" colspan="2">104</td>
+        <td class="red">English</td>
+    </tr>
+
+    <tr>
+        <td class="blue">Thursday</td>
+        <td class="purple" rowspan="2">Myanmar</td>
+        <td class="blue" colspan="2">103</td>
+        <td class="blue">Lab</td>
+        <td class="cyan">lunch</td>
+        <td class="blue" colspan="2">102</td>
+        <td class="red">English</td>
+    </tr>
+
+    <tr>
+        <td class="blue">Friday</td>
+        <td class="blue">104</td>
+        <td class="blue" colspan="2">Lab</td>
+        <td class="cyan">lunch</td>
+        <td class="blue" colspan="2">101</td>
+        <td class="blue">103</td>
+    </tr>
+</table>
+
+<div class="subjects">
+    101 - Introduction to Computer System (Daw Myo Myo)<br>
+    102 - Digital (Daw Nilar)<br>
+    103 - Information Systems (U Naing Win)<br>
+    104 - Computer Programming (U Mg Mg)<br>
+    Myanmar (Daw Win Win)<br>
+    English (Daw Soe Soe)<br>
+    Maths (Daw Ei Mon)
+</div>
+</body>
+</html>
